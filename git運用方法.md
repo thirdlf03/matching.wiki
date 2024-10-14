@@ -46,6 +46,8 @@ developブランチから派生したブランチで、〇〇の部分には自�
 コード書いたあとに,git pullを実行するとconflictが起こる可能性があります。
 もしなった時はslackで伝えてもらったら対応します
 
-
+### Pushの時にパスワードが求められる時
+tokenを入れてください
+https://qiita.com/koji4104/items/e2bd9f98ffa5b1c4610d
 
 
