@@ -31,9 +31,15 @@ developブランチから派生したブランチで、〇〇の部分には自�
 
 これを繰り返す
 
+もし動かない時はこれを試してください  
+`sail composer install`  
+`sail npm install`  
 
 
-[[開発環境セットアップ|開発環境セットアップ]]ここでgit cloneで環境を作っていると思います  
+
+[[開発環境セットアップ|開発環境セットアップ]]  
+ここでgit cloneで環境を作っていると思います  
+
 デフォルトだとmainなのでdevelopに変更  
 `git switch develop`  
 
